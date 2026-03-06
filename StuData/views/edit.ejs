@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update</title>
+</head>
+<body>
+    <h1>Update Info of Student like Mobile No And Email</h1>
+    <form action="/student/<%=info._id%>?_method=PUT" method="post">
+        <textarea name="mobileno" rows="2" cols="25"><%=info.mobileno %></textarea>
+        <br><br>
+        <textarea name="email" rows="2" cols="25"><%=info.email %></textarea>
+        <br>
+        <br>
+        <button>Submit</button>
+    </form>
+</body>
+</html>

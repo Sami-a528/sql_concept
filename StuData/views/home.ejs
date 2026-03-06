@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information</title>
+    <link rel="stylesheet" href="./home.css">
+</head>
+<body>
+    <h1>All Student Information Here</h1>
+    <% for(info of infos){ %>
+        <div class="div1">
+            <div class="div2">
+                <p>Student Name : <%= info.name %></p>
+                <p>Student Class : <%= info.standard %></p>
+                <p>Student Roll no : <%= info.rollno %></p>
+                <p>Student Mobile no : <%= info.mobileno %></p>
+                <p>Student Email : <%= info.email %></p>
+                <p>Student Home : <%= info.home %></p>
+            </div>
+            <div class="btnN">
+                <form action="/student/<%=info._id%>/edit" method="get">
+                    <button class="btnN">Update Info</button>
+                </form>
+            </div>
+            <br><br>
+            <div class="btnN">
+                <form action="/student/<%=info._id%>?_method=DELETE" method="post">
+                    <button class="btnN">Delete Info</button>
+                </form>
+            </div>
+        </div>
+    <%}%>
+    <div>
+        <form action="/student/new" method="get">
+            <button>Add New Info</button>
+        </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,39 @@
+body{
+    padding-left: 20px;
+}
+h1{
+    color: green;
+}
+.div1{
+    background-color: aliceblue;
+    padding: 20px;
+    border: 1px solid black;
+    border-radius: 15px;
+    display: inline-block;
+    margin: 5px;
+}
+.div2{
+    background-color: rgb(160, 158, 158);
+    border: 1px solid red;
+    border-radius: 10px;
+    padding: 10px;
+    color: rgb(120, 42, 42);
+    margin: 5px;
+    padding-left: 10px;
+}
+button{
+    background-color: dodgerblue;
+    width: 100px;
+    border-radius: 10px;
+    border: none;
+}
+.btnN{
+    background-color: aquamarine !important;
+    border: none;
+    /* display: inline-block; */
+    flex-wrap: wrap;
+    border-radius: 10px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}

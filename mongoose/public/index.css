@@ -1,0 +1,30 @@
+body{
+    margin-left: 20px;
+}
+h1{
+    color: maroon;
+    text-align: center;
+}
+.chat{
+    background-color: aliceblue;
+    padding: 20px;
+    border-radius: 20px;
+    margin: 10px;
+    display: inline-block;
+}
+.msg{
+    background-color: dodgerblue;
+    padding: 5px 15px;
+    border-radius: 15px;
+}
+button{
+    background-color: dodgerblue;
+    border-radius: 10px;
+    width: 100px;
+}
+.addupadte{
+    padding-left: 20px;
+}
+.editdel{
+    display: flex;
+}
